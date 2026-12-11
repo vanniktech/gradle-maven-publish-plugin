@@ -1,5 +1,5 @@
 [versions]
-gradle = "9.9.4"
+gradle = "9.10.0-milestone-1"
 
 kotlin = "2.5.0-RC2"
 
